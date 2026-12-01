@@ -6,11 +6,11 @@ Dataset and Python scripts accompanying the manuscript by Taniguchi et al.
 
 ***## Files***
 
-\- `TDEI\_Dataset.csv`: Logistic-regression dataset containing 117 observations, including 16 flashover events.
+\- `TDEI_Dataset.csv`: Logistic-regression dataset containing 117 observations, including 16 flashover events.
 
-\- `TDEI\_Logistic\_revised.py`: Unregularized logistic regression, ROC analysis, stratified five-fold cross-validation, and flashover-probability contour plots.
+\- `TDEI_Logistic_revised.py`: Unregularized logistic regression, ROC analysis, stratified five-fold cross-validation, and flashover-probability contour plots.
 
-\- `TDEI\_Supplementary\_Validation\_added.py`: Supplementary L2-regularized five-fold cross-validation (C = 1.0).
+\- `TDEI_Supplementary_Validation_added.py`: Supplementary L2-regularized five-fold cross-validation (C = 1.0).
 
 
 
