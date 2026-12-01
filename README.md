@@ -18,7 +18,7 @@ Dataset and Python scripts accompanying the manuscript by Taniguchi et al.
 
 | Variable | Description                                         |
 
-|----------|-----------------------------------------------------|
+|---|---|
 
 |   Powder | Pollution material                                  |
 
